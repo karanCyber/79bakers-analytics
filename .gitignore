@@ -1,0 +1,11 @@
+# Generated, not committed — src/00_generate_orders.py is seeded, so any clone
+# reproduces data/raw/ byte for byte.
+data/raw/
+data/processed/
+data/*.duckdb
+
+__pycache__/
+*.pyc
+.venv/
+
+*.pbix
